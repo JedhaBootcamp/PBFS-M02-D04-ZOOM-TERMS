@@ -10,6 +10,10 @@ The platform is provided by Zoom Video Communications, Inc.
 
 You are responsible for the activity on your account.
 
+## 3. Payment
+
+Paid plans are billed in advance, every month or every year.
+
 ## 10. Content
 
 
