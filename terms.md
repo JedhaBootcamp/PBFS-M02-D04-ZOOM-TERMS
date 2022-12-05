@@ -8,7 +8,7 @@ The platform is provided by Zoom Video Communications, Inc.
 
 ## 2. Your account
 
-You are responsible for the activity on your account.
+You are responsible for the activity on your account and for keeping your password secret.
 
 ## 3. Payment
 
