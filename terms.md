@@ -12,7 +12,7 @@ You are responsible for the activity on your account and for keeping your passwo
 
 ## 3. Payment
 
-Paid plans are billed in advance, every month or every year.
+Paid plans are billed in advance, every month or every year. Taxes are added where the law asks for them.
 
 ## 10. Content
 
