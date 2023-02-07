@@ -4,7 +4,7 @@ These terms apply to every meeting, webinar and chat on the platform.
 
 ## 1. Who we are
 
-The platform is provided by Zoom Video Communications, Inc.
+The platform is provided by Zoom Video Communications, Inc., in San Jose, California.
 
 ## 2. Your account
 
