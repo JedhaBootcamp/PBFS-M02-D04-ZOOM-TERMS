@@ -14,6 +14,10 @@ You are responsible for the activity on your account and for keeping your passwo
 
 Paid plans are billed in advance, every month or every year. Taxes are added where the law asks for them.
 
+## 4. Support
+
+Support is available by chat for every paid plan.
+
 ## 10. Content
 
 
@@ -28,3 +32,7 @@ Service Generated Data is the information the platform collects about how it is 
 ### 10.3 Ownership
 
 You own your Customer Content.
+
+### 10.4 Our use of your content
+
+You give us a perpetual, worldwide, royalty-free license to use Customer Content and Service Generated Data to improve the platform, including for machine learning and artificial intelligence, such as training and tuning of models.
