@@ -16,7 +16,7 @@ Paid plans are billed in advance, every month or every year. Taxes are added whe
 
 ## 4. Support
 
-Support is available by chat for every paid plan.
+Support is available by chat for every paid plan, and by phone for Business plans.
 
 ## 10. Content
 
