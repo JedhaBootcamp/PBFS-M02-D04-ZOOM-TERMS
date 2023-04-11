@@ -8,7 +8,7 @@ The platform is provided by Zoom Video Communications, Inc., in San Jose, Califo
 
 ## 2. Your account
 
-You are responsible for the activity on your account and for keeping your password secret.
+You are responsible for the activity on your account and for keeping your password secret. Tell us at once if someone else uses it.
 
 ## 3. Payment
 
