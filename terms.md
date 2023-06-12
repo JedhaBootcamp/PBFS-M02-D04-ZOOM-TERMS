@@ -21,18 +21,18 @@ Support is available by chat for every paid plan, and by phone for Business plan
 ## 10. Content
 
 
-### 10.1 Customer Content
+### Section 10.1 Customer Content
 
-Customer Content is everything you and your participants upload or create on the platform: audio, video, chat, files and whiteboards.
+**Customer Content** is everything you and your participants upload or create on the platform: audio, video, chat, files and whiteboards.
 
-### 10.2 Service Generated Data
+### Section 10.2 Service Generated Data
 
-Service Generated Data is the information the platform collects about how it is used, such as the length of a meeting or the quality of a call.
+**Service Generated Data** is the information the platform collects about how it is used, such as the length of a meeting or the quality of a call.
 
-### 10.3 Ownership
+### Section 10.3 Ownership
 
-You own your Customer Content.
+You own your **Customer Content**.
 
-### 10.4 Our use of your content
+### Section 10.4 Our use of your content
 
-You give us a perpetual, worldwide, royalty-free license to use Customer Content and Service Generated Data to improve the platform, including for machine learning and artificial intelligence, such as training and tuning of models.
+You give us a perpetual, worldwide, royalty-free license to use **Customer Content** and **Service Generated Data** to improve the platform, including for machine learning and artificial intelligence, such as training and tuning of models.
