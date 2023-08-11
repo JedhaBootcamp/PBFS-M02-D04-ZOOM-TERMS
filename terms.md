@@ -35,6 +35,6 @@ You own your **Customer Content**.
 
 ### Section 10.4 Our use of your content
 
-You give us a perpetual, worldwide, royalty-free license to use **Customer Content** and **Service Generated Data** to improve the platform, including for machine learning and artificial intelligence, such as training and tuning of models.
+We do not use audio, video, chat, screen sharing, attachments or other communications-like **Customer Content** to train our or third-party artificial intelligence models.
 
-Notwithstanding the above, we will not use audio, video or chat **Customer Content** to train our artificial intelligence models without your consent.
+You own your **Customer Content**, and we use it only to provide the services you ask for.
