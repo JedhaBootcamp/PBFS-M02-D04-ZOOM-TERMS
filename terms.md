@@ -18,6 +18,10 @@ Paid plans are billed in advance, every month or every year. Taxes are added whe
 
 Support is available by chat for every paid plan, and by phone for Business plans.
 
+## 5. Changes to these terms
+
+We tell you by email 30 days before a change to these terms takes effect.
+
 ## 10. Content
 
 
